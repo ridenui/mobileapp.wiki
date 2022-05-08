@@ -1,0 +1,1 @@
+We continuously deploy IPAs from every branches created. You can simply install them from https://ridenui.org/
